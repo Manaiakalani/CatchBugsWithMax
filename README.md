@@ -1,6 +1,6 @@
 # CatchBugsWithMax
 
-<img src="docs/assets/gameplay.gif" alt="CatchBugsWithMax gameplay" width="800" />
+<img src="docs/assets/gameplay.webp" alt="CatchBugsWithMax gameplay" width="800" />
 
 Drift through a lofi garden, hover to scoop up critters with your net, and keep those corporate Sev 1 bombs out of production.
 
@@ -70,7 +70,7 @@ Or play the hosted copy at [https://manaiakalani.github.io/CatchBugsWithMax/](ht
 ├── script.js     # Game logic and interactions
 ├── LICENSE       # MIT License
 ├── README.md     # You are here
-└── docs/assets/  # Logo, screenshot, and gameplay GIF
+└── docs/assets/  # Logo, screenshot, and gameplay WebP
 ```
 
 ---
