@@ -1,17 +1,17 @@
-# CatchBugsWithMax
-
-<img src="docs/assets/gameplay.webp" alt="CatchBugsWithMax gameplay" width="800" />
-
-Drift through a lofi garden, hover to scoop up critters with your net, and keep those corporate Sev 1 bombs out of production.
+<div align="center">
+  <img src="docs/assets/logo.svg" alt="CatchBugsWithMax logo" width="96" />
+  <h1>CatchBugsWithMax</h1>
+  <p><strong>Drift through a lofi garden, hover to scoop up critters with your net, and keep those corporate Sev 1 bombs out of production.</strong></p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/Manaiakalani/CatchBugsWithMax" alt="MIT License" /></a>
+    <a href="https://github.com/Manaiakalani/CatchBugsWithMax/actions/workflows/pages.yml"><img src="https://github.com/Manaiakalani/CatchBugsWithMax/actions/workflows/pages.yml/badge.svg" alt="Deploy GitHub Pages" /></a>
+  </p>
+  <img src="docs/assets/gameplay.webp" alt="CatchBugsWithMax gameplay" width="800" />
+</div>
 
 **Play:** [CatchBugsWithMax on GitHub Pages](https://manaiakalani.github.io/CatchBugsWithMax/) or open [`index.html`](index.html) in any modern browser. No build, no account, no `npm install`.
 
 **How to play:** move your cursor to guide the net (🥅) · hover a bug to catch it · hover a bomb (💣) and the garden becomes a Sev 1 incident.
-
-<p>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Manaiakalani/CatchBugsWithMax" alt="MIT License" /></a>
-  <a href="https://github.com/Manaiakalani/CatchBugsWithMax/actions/workflows/pages.yml"><img src="https://github.com/Manaiakalani/CatchBugsWithMax/actions/workflows/pages.yml/badge.svg" alt="Deploy GitHub Pages" /></a>
-</p>
 
 <img src="docs/assets/hero.png" alt="CatchBugsWithMax screenshot" width="800" />
 
