@@ -71,9 +71,11 @@ Or play the hosted copy at [https://manaiakalani.github.io/CatchBugsWithMax/](ht
 /
 ├── index.html            # Game UI, embedded CSS, stats panel, flyout menu
 ├── script.js             # Game loop, spawning, power-ups, scoring, stats, menu
+├── robots.txt            # Points crawlers at the sitemap
+├── sitemap.xml           # Lists the game page on GitHub Pages
 ├── docs/assets/          # Logo, screenshots, and gameplay WebP
 ├── .github/workflows/
-│   └── pages.yml         # Copies index.html + script.js to _site and deploys Pages
+│   └── pages.yml         # Copies the site to _site and deploys Pages
 ├── LICENSE               # MIT License
 └── README.md             # You are here
 ```
@@ -95,6 +97,10 @@ There is no automated test suite or CI check job. The only workflow, [`.github/w
 - **No sound**: the page has no audio.
 
 ---
+
+## Contributing
+
+Bug reports and pull requests are welcome — open an issue or fork and branch away. Keep it dependency-free and cozy.
 
 ## License
 

@@ -30,7 +30,9 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp index.html script.js _site/
+          cp index.html script.js robots.txt sitemap.xml _site/
+          mkdir -p _site/docs/assets
+          cp docs/assets/hero.png _site/docs/assets/
           touch _site/.nojekyll
 
       - name: Upload artifact
